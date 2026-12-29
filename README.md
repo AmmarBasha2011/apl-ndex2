@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ndex2 للغة APL
 
 مكتبة ndex2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ndex2`.
